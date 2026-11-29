@@ -1,4 +1,4 @@
-# Machine Learning Foundations
+# Machine Learning AI Foundations
 
 > A hands-on learning journey through the Python tools behind data analysis and machine learning.
 
