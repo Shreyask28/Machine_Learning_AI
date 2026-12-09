@@ -6,7 +6,7 @@ is_student =True
 
 print(type(age))
 
-rollno=input(int())
+rollno = input("Enter your roll number: ")
 
 print(rollno)
 
