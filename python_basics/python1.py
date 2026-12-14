@@ -27,7 +27,7 @@ print(cars)
 
 cars =('bmw','mercedes','volkswagon',25)
 
-#print(cars(3)) #not callable
+#print(cars[3]) #not callable
 
 # there cannnot be made changes in tuple or not callable it is fixed
 
